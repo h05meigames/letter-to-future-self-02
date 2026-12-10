@@ -42,10 +42,10 @@ import { join } from "node:path";
 const ENTRY =
   "Dear future me — remember March, when you panic-sold your SOL at 2 a.m. " +
   "for $118 because the chart looked like a cliff, then watched it climb " +
-  "past $180 by June without you? That loss wasn't the market's fault; it " +
-  "was yours, for selling a fear instead of a plan. Next time the red " +
-  "candles scream, close the app and sleep on it; let tomorrow's calmer " +
-  "self decide. You already paid for this lesson once. Don't buy it again. — Me";
+  "past $180 by June without you? That one tap cost you $340, and three " +
+  "months of kicking yourself. Next time the red candles scream, close " +
+  "the app and sleep on it; let tomorrow's calmer self decide. You " +
+  "already paid for this lesson once. Don't buy it again. — Me";
 
 const outDir =
   process.env.MAKEFUN_OUTPUT_DIR || "/output";
